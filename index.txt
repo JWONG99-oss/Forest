@@ -1,0 +1,16 @@
+sprites/umbreon.bin 37456
+sprites/espeon.bin 86416
+anim/6c2ebeb34ba8e24047d9c911eedcc42e.bin 65552
+anim/lil_cat_animation.bin 47120
+anim/eye_roll.bin 34832
+anim/fallout_cat.bin 6160
+anim/kirby_umbrella.bin 26640
+anim/kuromi_1.bin 24592
+anim/kuromi2.bin 24592
+anim/pom-pom-purin-spinning.bin 15376
+anim/screen_recording_2026-11-21_201236_edite.bin 37904
+anim/snorlax.bin 12304
+anim/sakura_blossoms.bin 10256
+anim/spooky_eye.bin 14352
+anim/venom_drool.bin 13328
+anim/wizard-dance.bin 24592
